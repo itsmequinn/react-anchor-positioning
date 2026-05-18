@@ -1,4 +1,22 @@
 {
-  "name": "react-anchor-positioning",
-  "packageManager": "yarn@4.12.0"
+  "name": "react-anchor-positioning-mono",
+  "packageManager": "yarn@4.12.0",
+  "scripts": {
+    "start": "yarn workspace react-anchor-positioning dev",
+    "lint": "yarn workspaces foreach -pA run lint"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "dependencies": {
+    "@stylistic/eslint-plugin": "^5.10.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "typescript-eslint": "^8.59.2"
+  }
 }
