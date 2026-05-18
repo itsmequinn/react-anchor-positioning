@@ -1,15 +1,22 @@
 {
   "name": "react-anchor-positioning",
-  "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/react-anchor-positioning.js",
+      "require": "./dist/react-anchor-positioning.cjs",
+      "default": "./dist/react-anchor-positioning.cjs"
+    }
+  },
+  "types": "./dist/react-anchor-positioning.d.ts",
   "scripts": {
     "dev": "vite build --watch",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
-  "dependencies": {
+  "peerDependencies": {
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
   },
@@ -24,6 +31,7 @@
     "babel-plugin-react-compiler": "^1.0.0",
     "globals": "^17.6.0",
     "typescript": "~6.0.2",
-    "vite": "^8.0.12"
+    "vite": "^8.0.12",
+    "vite-plugin-dts": "^5.0.0"
   }
 }
